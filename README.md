@@ -161,3 +161,9 @@ If you can, update to the latest `leifliddy/macbook12-audio-driver` first. Use t
 The same machine also has a verified internal FaceTimeHD webcam fix documented here:
 
 - https://github.com/neron82/macbook10-1-facetimehd-linux
+
+## Fork tracking
+
+A PR was opened against `juicecultus/macbook12-audio-driver`, where issues are disabled and the older playback-only A1534 path was still present:
+
+- https://github.com/juicecultus/macbook12-audio-driver/pull/1
