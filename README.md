@@ -155,3 +155,9 @@ After reboot:
 ## Safer recommendation
 
 If you can, update to the latest `leifliddy/macbook12-audio-driver` first. Use this patch for older installs or forks where the explicit A1534 path still bypasses generic HDA capture.
+
+## Related MacBook10,1 hardware fix
+
+The same machine also has a verified internal FaceTimeHD webcam fix documented here:
+
+- https://github.com/neron82/macbook10-1-facetimehd-linux
