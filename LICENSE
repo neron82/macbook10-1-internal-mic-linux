@@ -1,0 +1,5 @@
+This repository contains documentation, helper scripts, and patches for the GPL-licensed macbook12-audio Linux driver.
+
+Patch files are intended to be used with the upstream macbook12-audio driver and should be treated as GPL-2.0-only unless the upstream project states otherwise.
+
+Documentation in this repository may be used under CC0-1.0.

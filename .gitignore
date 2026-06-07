@@ -1,0 +1,17 @@
+# Local audio captures
+*.wav
+*.flac
+*.raw
+*.pcm
+
+# Kernel/module/build artifacts
+*.ko
+*.ko.zst
+*.o
+*.mod
+*.cmd
+.cache/
+build/
+
+# Local backups
+*.before-*
